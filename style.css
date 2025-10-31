@@ -1,0 +1,163 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #f9f9f9;
+  line-height: 1.6;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 1.5rem 10%;
+  background: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.logo a {
+  text-decoration: none;
+  color: #005fcc;
+}
+.logo span {
+  color: #0077ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 7rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 700;
+  font-size: 21px;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #0077ff;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  text-align: center;
+  background: #eef5ff;
+  padding: 0 1rem;
+  margin-top: 8remT;
+}
+
+.hero h2 span {
+  color: #0077ff;
+}
+
+.hero .btn {
+  margin-top: -11rem;
+  padding: 1rem 1.5rem;
+  background: #0077ff;
+  color: white;
+  text-transform: uppercase;
+  border-radius: 35px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.hero .btn:hover {
+  background: #005fcc;
+}
+
+/* ====== SECTIONS ====== */
+section {
+  padding: 4rem 10%;
+  height: 50vh;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #0077ff;
+}
+
+/* ====== ABOUT ====== */
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ====== SKILLS ====== */
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+}
+
+.skills li {
+  background: #0077ff;
+  color: white;
+  padding: 2rem 2rem;
+  border-radius: 50%;
+  font-size: 0.95rem;
+}
+
+/* ====== PORTFOLIO ====== */
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #0077ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+/* ====== CONTACT ====== */
+.contact ul {
+  list-style: none;
+  text-align: center;
+}
+
+.contact li {
+  margin: 0.5rem 0;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #0077ff;
+  color: white;
+  font-size: 0.9rem;
+}
