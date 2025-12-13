@@ -156,13 +156,14 @@ body {
 
 .hero-right {
   width: 50%;
-  margin-bottom: 270px;
+  margin-bottom: 220px;
 }
 
 .img-bck {
   background: #005fcc;
-  height: 30rem;
-  width: 40rem;
+  margin-top: 20px;
+  height: 25rem;
+  width: 35rem;
   border-radius: 65% 35% 45% 55% / 55% 45% 65% 35%;
   animation: blob 10s ease-in-out infinite;
 }
@@ -358,7 +359,7 @@ h2 {
   text-align: center;
   height: 50vh;
 
-  margin-top: 140px;
+  margin-top: 270px;
 }
 
 /* Video Background */
@@ -370,7 +371,7 @@ h2 {
   min-width: 75%;
   height: auto;
   width: auto;
-  transform: translate(-50%, -50%) rotate(90deg); /* rotate vertical video */
+  transform: translate(-50%, -50%) rotate(90deg);
   transform-origin: center center;
   background-color: #005fcc;
 }
@@ -389,7 +390,7 @@ h2 {
   font-weight: 500;
   background-color: #8dc2ff59;
   border: none;
-  position: relative; /* ensure it stays above video */
+  position: relative;
   z-index: 1;
 }
 
