@@ -4,10 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
     <title>Testimony</title>
   </head>
   <body>
-    <header class="hero" id="hero">
+    <header class="header" id="hero">
       <nav class="navbar">
         <h1 class="logo">
           <a href="#hero">BaBs<span>.</span></a>
@@ -16,21 +18,59 @@
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#blogs">Blogs</a></li>
+          <li><a href="#contact" class="contacts">Contact</a></li>
         </ul>
       </nav>
 
-      <div class="hero-content">
-        <h2>Hi, I'm <span>Tessy</span></h2>
-        <h3>Frontend Developer</h3>
-        <p>I build clean, responsive, and user-friendly web experiences.</p>
-        <a href="#portfolio" class="btn">Download My CV</a>
+      <section class="hero">
+  <div class="hero-container">
+    
+   
+
+    <!-- LEFT SIDE CONTENT -->
+    <div class="hero-left">
+
+      <h1>Hi, I'm <span class="name">Tessy</span></h1>
+
+      <h2 class="type-text">
+        <span id="typewriter"></span>
+      </h2>
+    
+
+     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+      Quia error nulla dicta nihil in ipsum. Aut veritatis asperiores,
+       sit deserunt atque ipsa eius omnis voluptate. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque placeat minus aperiam rem neque, doloremque ex cupiditate ipsa quasi accusamus 
+       tempora impedit, quaerat debitis consequuntur.</p>
+      <!-- SOCIAL ICONS -->
+      <div class="hero-socials">
+        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
       </div>
+
+      <!-- BUTTON -->
+      <a href="#" class="hero-btn">Download My CV</a>
+
+         </div>
+        <!-- RIGHT SIDE IMAGE -->
+    <div class="hero-right">
+      <div class="img-bck"><img src="images/Tess.png" alt="Tessy" class="hero-img"></div>
+    </div>
+
+
+   
+
+  </div>
+</section>
+
     </header>
 
     <!-- ====== ABOUT SECTION ====== -->
-    <section id="about" class="about">
-      <h2>About Me</h2>
+    <section id="about" class="about scroll-element">
+      <h2>About Me....</h2>
+      
       <p>
         I'm Tessy, a frontend developer passionate about creating simple and
         functional web experiences. With a background in Science Laboratory
@@ -54,7 +94,7 @@
     </section>
 
     <!-- ====== SKILLS SECTION ====== -->
-    <section id="skills" class="skills">
+    <section id="skills" class="skills scroll-element">
       <h2>My Skills</h2>
       <ul>
         <li>HTML</li>
@@ -67,47 +107,142 @@
     </section>
 
     <!-- ====== PORTFOLIO SECTION ====== -->
-    <section id="portfolio" class="portfolio">
+    <section id="portfolio" class="portfolio scroll-element">
       <h2>My Projects</h2>
       <div class="project-container">
-        <div class="project-card">
-          <h3>Tocasson Website</h3>
-          <p>Business website built with HTML, CSS, and JavaScript.</p>
-          <a href="#" target="_blank">Live Demo</a>
-        </div>
+
 
         <div class="project-card">
-          <h3>Gagner Website</h3>
-          <p>
-            Corporate website showcasing professional design and responsiveness.
-          </p>
-          <a href="#" target="_blank">Live Demo</a>
-        </div>
+  <div class="project-image"></div>
 
+  <div class="project-info">
+    <h3>Gagner Website</h3>
+    <p>Corporate website showcasing professional design and responsiveness.
+</p>
+    <a href="#" class="btn">View Project</a>
+  </div>
+</div>
         <div class="project-card">
-          <h3>Blog Website</h3>
-          <p>
-            Personal blog platform created as part of my monthly web project
-            challenge.
-          </p>
-          <a href="#" target="_blank">Live Demo</a>
-        </div>
+  <div class="project-image" style="height: 180px;
+  background-image: url('images/pathAscend-img.png');
+  background-size: cover;
+  background-position: center;
+  "></div>
+
+  <div class="project-info">
+    <h3>Gagner Website</h3>
+    <p>Corporate website showcasing professional design and responsiveness.
+</p>
+    <a href="#" class="btn">View Project</a>
+  </div>
+</div>
+        <div class="project-card">
+  <div class="project-image" style="height: 180px;
+  background-image: url('images/tocasson-img.png');
+  background-size: cover;
+  background-position: center;
+  "></div>
+
+  <div class="project-info">
+    <h3>Gagner Website</h3>
+    <p>Corporate website showcasing professional design and responsiveness.
+</p>
+    <a href="#" class="btn">View Project</a>
+  </div>
+</div>
+
       </div>
     </section>
 
+
+    <!-- =========BLOG SECTION============= -->
+<section id="blog" class="blog">
+  <h2 class="section-title">Blog</h2>
+  <div class="blog-container">
+
+    <div class="blog-card">
+      <img src="images/blog-1.jpg" alt="Motivation vs Consistency">
+      <h3>Motivation vs Consistency: What Learning Tech Taught Me</h3>
+      <p>Consistency is what carries progress forward, even when motivation fades. Showing up consistently is what really builds skill and growth.</p>
+      <span class="blog-date">Dec 2025</span>
+      <a href="https://medium.com/@tessysamuel217/motivation-vs-consistency-what-learning-tech-taught-me-when-i-first-started-learning-tech-i-c62e9ce29170" target="_blank">Read article →</a>
+    </div>
+
+    <div class="blog-card">
+      <img src="images/blog 2.jpg" alt="Why I Stopped Waiting to Feel Ready">
+      <h3>Why I Stopped Waiting to Feel Ready</h3>
+      <p>Waiting for motivation or confidence only delays growth. Start small, start imperfectly, and take action even if you’re unsure.</p>
+      <span class="blog-date">Dec 2025</span>
+      <a href="https://medium.com/@tessysamuel217/why-i-stopped-waiting-to-feel-ready-593ec1d8d702" target="_blank">Read article →</a>
+    </div>
+
+    <div class="blog-card">
+      <img src="images/blog-3.jpg" alt="Why I Stopped Waiting to Feel Ready">
+      <h3>Why I Stopped Waiting to Feel Ready</h3>
+      <p>Waiting for motivation or confidence only delays growth. Start small, start imperfectly, and take action even if you’re unsure.</p>
+      <span class="blog-date">Dec 2025</span>
+      <a href="https://medium.com/@tessysamuel217/why-i-stopped-waiting-to-feel-ready-593ec1d8d702" target="_blank">Read article →</a>
+    </div>
+
+  </div>
+</section>
+
+
+
     <!-- ====== CONTACT SECTION ====== -->
-    <section id="contact" class="contact">
-      <h2>Contact Me</h2>
-      <p>Let’s connect! You can reach me at:</p>
-      <ul>
-        <li>Email: <a href="mailto:tessy@example.com">tessy@example.com</a></li>
-        <li><a href="#" target="_blank">LinkedIn</a></li>
-        <li><a href="#" target="_blank">GitHub</a></li>
-      </ul>
+    <section id="contact" class="contact scroll-element">
+       <video autoplay muted loop id="contact-video">
+    <source src="video/contact.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+      <button>
+        <i class="fa-solid fa-phone"></i>
+        Let's Connect
+      </button>
+
+      <h2>Get in Touch</h2>
+
+      <p>Let's connect and discuss your next project</p>
+      <div class="contact-btns">
+        <ul>
+          <li>
+            <a href="#">
+              <i class="fa-brands fa-github"></i>
+              Github
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-regular fa-envelope"></i>
+              Email
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-brands fa-linkedin"></i>
+             LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-brands fa-twitter"></i>
+              Twitter
+            </a>
+          </li>
+         
+        </ul>
+      </div>
     </section>
 
     <footer>
       <p>© 2025 Tessy. All rights reserved.</p>
     </footer>
+    <!-- <a href="#" class="scroll-btn">
+    <i class="fa-solid fa-arrow-up"></i>
+    </a> -->
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+<script src="index.js"></script> 
+</body>
+
   </body>
 </html>
