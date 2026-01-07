@@ -4,24 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <title>Testimony</title>
   </head>
   <body>
     <header class="header" id="hero">
-      <nav class="navbar">
-        <h1 class="logo">
-          <a href="#hero">BaBs<span>.</span></a>
-        </h1>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#blogs">Blogs</a></li>
-          <li><a href="#contact" class="contacts">Contact</a></li>
-        </ul>
-      </nav>
+   <nav class="navbar">
+  <h1 class="logo">
+    <a href="#hero">BaBs<span>.</span></a>
+  </h1>
+
+  <!-- Hamburger -->
+  <input type="checkbox" id="menu-toggle" />
+  <label for="menu-toggle" class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#blogs">Blogs</a></li>
+    <li><a href="#contact" class="contacts">Contact</a></li>
+  </ul>
+</nav>
+
+
+
 
       <section class="hero">
   <div class="hero-container">
@@ -38,20 +51,34 @@
       </h2>
     
 
-     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
-      Quia error nulla dicta nihil in ipsum. Aut veritatis asperiores,
-       sit deserunt atque ipsa eius omnis voluptate. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque placeat minus aperiam rem neque, doloremque ex cupiditate ipsa quasi accusamus 
-       tempora impedit, quaerat debitis consequuntur.</p>
-      <!-- SOCIAL ICONS -->
-      <div class="hero-socials">
-        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
-        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
-      </div>
+<p>
+  I'm a frontend developer passionate about crafting clean, responsive, and 
+  accessible web experiences. I love blending creativity with logic to solve 
+  problems and turn ideas into functional interfaces. Whether it's building 
+  interactive features, refining design details, or learning new tools, I enjoy 
+  every step of the process and strive to create work that is both practical 
+  and impactful. Explore my projects and see how I bring ideas to life.
+</p>
+
+
+<div class="hero-socials">
+  <a href="https://github.com/Vendysam" target="_blank" rel="noopener noreferrer" title="GitHub">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/testimony-samuel-287252211" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <i class="fab fa-linkedin"></i>
+  </a>
+  <a href="https://x.com/samuel12_tessy" target="_blank" rel="noopener noreferrer" title="Twitter">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
 
       <!-- BUTTON -->
-      <a href="#" class="hero-btn">Download My CV</a>
+      <a href="https://docs.google.com/document/d/1WCcEIwbNbp0C3xgd79ruSE9gS9KdqqBAzS49Pvx5gq0/edit?usp=sharing" target="_blank" class="hero-btn">Download My CV</a>
 
          </div>
         <!-- RIGHT SIDE IMAGE -->
@@ -77,20 +104,17 @@
         Technology (Geology option), I love blending creativity and logic to
         solve problems through code.
       </p>
-      <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sapiente quia
-        omnis praesentium adipisci quasi eius laudantium, vitae dolore eos
-        ducimus modi quisquam aut, sit voluptatum eveniet similique quis
-        deserunt assumenda consequuntur! Sapiente, dolore sunt. Qui nobis quis
-        tempora quisquam, maxime quam quo iste suscipit, molestias
-        necessitatibus nisi ipsa aperiam veniam impedit facilis odio eligendi
-        accusamus. Adipisci nisi voluptatibus laborum quaerat nesciunt possimus
-        doloribus itaque id, quibusdam praesentium magnam ipsam ratione iure
-        repudiandae dolore, esse impedit voluptatum cum mollitia. Architecto,
-        voluptas rem voluptates atque totam vero. Repudiandae voluptates eaque
-        explicabo nesciunt maxime natus similique voluptatem suscipit rem
-        ducimus. Est, iure?
-      </p>
+    <p>
+  I enjoy turning ideas into responsive, accessible interfaces and paying close
+  attention to details that improve user experience. I’m particularly interested
+  in writing clean, maintainable code and continuously improving my skills
+  through hands-on projects and consistent learning. I enjoy breaking down
+  complex problems into simple solutions and approaching each project with both
+  creativity and logic. I value collaboration, clear communication, and building
+  solutions that are not only visually appealing but also practical, scalable,
+  and impactful.
+</p>
+
     </section>
 
     <!-- ====== SKILLS SECTION ====== -->
@@ -119,7 +143,7 @@
     <h3>Gagner Website</h3>
     <p>Corporate website showcasing professional design and responsiveness.
 </p>
-    <a href="#" class="btn">View Project</a>
+    <a href="https://gagnerapp.com" class="btn" target="_blank">View Project</a>
   </div>
 </div>
         <div class="project-card">

@@ -10,13 +10,53 @@ body {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  padding: 1.5rem 10%;
+  padding: 1rem 10%;
   background: white;
   position: fixed;
   width: 100%;
   left: -110px;
   top: 0;
   z-index: 10;
+}
+
+/* ===== HAMBURGER MENU ===== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #0077ff;
+  margin: 4px 0;
+  transition: 0.3s;
+}
+
+/* ===== MOBILE NAV ===== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex !important;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: white;
+    width: 100%;
+    flex-direction: column;
+    text-decoration: none;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.5rem 0;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
 }
 
 .logo {
@@ -42,6 +82,7 @@ body {
   color: #333;
   font-weight: 700;
   font-size: 21px;
+  text-decoration: none;
   text-transform: uppercase;
   transition: color 0.3s ease;
 }
@@ -116,20 +157,24 @@ body {
 
 /* SOCIAL ICONS */
 .hero-socials {
-  margin: 1.8rem 0;
+  margin: 2rem 0;
+  display: flex;
 }
 
 .hero-socials a {
-  font-size: 1.3rem;
+  font-size: 1rem;
   margin-right: 1rem;
   background-color: #0077ff;
   padding: 0.5rem 0.7rem;
   border-radius: 50%;
   color: #fff;
   transition: 0.3s;
-  width: 20px;
-  height: 20px;
-
+  text-decoration: none;
+  width: 17px;
+  height: 17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   text-align: center;
 }
 
@@ -478,4 +523,205 @@ footer {
   color: #fff;
   box-shadow: 0 0.1rem 0.6rem rgba(0, 0, 0, 0.2);
   border-radius: 0.3rem;
+}
+
+@media (max-width: 768px) {
+  /* ===== NAVBAR ===== */
+  .navbar {
+    flex-direction: column;
+    padding: 1rem;
+    left: 0;
+  }
+
+  .nav-links {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .nav-links .contacts {
+    margin-top: 0;
+    padding: 0.6rem 1.2rem;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    height: auto;
+    padding: 6rem 1.5rem 3rem;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .hero-left {
+    align-items: center;
+  }
+
+  .hero-left h1 {
+    font-size: 2rem;
+  }
+
+  #typewriter {
+    font-size: 24px;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+  }
+
+  /* HERO IMAGE */
+  .hero-right {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .img-bck {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+  }
+
+  /* ===== SECTIONS ===== */
+  section {
+    height: auto;
+    padding: 3rem 1.5rem;
+  }
+
+  .about h2 {
+    font-size: 32px;
+  }
+
+  .about p {
+    font-size: 14px;
+  }
+
+  /* ===== SKILLS ===== */
+  .skills li {
+    width: 90px;
+    height: 90px;
+    font-size: 14px;
+  }
+
+  /* ===== PORTFOLIO ===== */
+  .portfolio {
+    margin-top: 0;
+  }
+
+  .project-container {
+    flex-direction: column;
+  }
+
+  /* ===== BLOG ===== */
+  .blog {
+    margin-top: 3rem;
+    padding: 3rem 1.5rem;
+  }
+
+  /* ===== CONTACT ===== */
+  .contact {
+    height: auto;
+    margin-top: 3rem;
+    padding: 3rem 1.5rem;
+  }
+
+  #contact-video {
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+  }
+
+  .contact h2 {
+    font-size: 28px;
+  }
+
+  .contact p {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .contact-btns ul {
+    flex-direction: column;
+  }
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+  display: none;
+}
+
+/* HAMBURGER ICON */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 0.1px;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #0077ff;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 768px) {
+  .navbar {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    z-index: 1000;
+    max-height: 25px;
+  }
+
+  .nav-links {
+    top: 60px;
+  }
+
+  body {
+    padding-top: 60px;
+  }
+  .hamburger {
+    display: flex;
+  }
+
+  .logo {
+    margin-right: 474px;
+    margin-top: 33px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    gap: 1rem;
+    padding: 1rem 0;
+    z-index: 99;
+  }
+
+  #menu-toggle:checked + .hamburger + .nav-links {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
 }
